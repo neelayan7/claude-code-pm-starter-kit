@@ -15,16 +15,16 @@ See it working on a made-up company: [acme-crm-sandbox](https://github.com/neela
 | `context/words.md` | What your words mean ("active user = …"). The most underrated file. |
 | `context/decisions.md` | What you already decided, and why |
 | `context/lessons.md` | Every time Claude gets something wrong, add one line here |
-| `.claude/skills/explain-a-number/` | Recipe: why did a number go up or down? |
-| `.claude/skills/find-patterns/` | Recipe: top themes in calls, tickets or feedback, with exact quotes |
-| `.claude/skills/plan-with-decisions/` | Recipe: idea → plan + the decisions only you should make → stop |
+| `.claude/skills/explain-a-number/` | Skill: why did a number go up or down? |
+| `.claude/skills/find-patterns/` | Skill: top themes in calls, tickets or feedback, with exact quotes |
+| `.claude/skills/plan-with-decisions/` | Skill: idea → plan + the decisions only you should make → stop |
 | `.claude/hooks/protect_raw_data.py` | A rule Claude can't skip: it can never edit `data/raw/` |
 
 ## Your first week
 1. **Day 1:** fill in `context/`. Don't write more than a page per file.
 2. **Day 2:** put one real export in `data/raw/` (cancellations, tickets, survey). Ask a real question.
 3. **Day 3:** every time you correct Claude, add a line to `context/lessons.md`.
-4. **Day 5:** the task you did twice this week becomes a recipe. Copy a skill folder and edit it.
+4. **Day 5:** the task you did twice this week becomes a skill. Copy a skill folder and edit it.
 
 ## Not a Product Manager yet? Use it as a portfolio project
 1. Fill in `context/` for an app you use every day (Zomato, Swiggy, Spotify, the product at your job).
@@ -39,7 +39,7 @@ See it working on a made-up company: [acme-crm-sandbox](https://github.com/neela
 - Turn off connections you're not using. Each one fills Claude's working memory.
 - Start a fresh chat (`/clear`) between unrelated tasks.
 - Ask for numbers from a script, never from Claude's head.
-- Read any recipe before you install it. Recipes can hide instructions.
+- Read any skill before you install it. Skills can hide instructions.
 
 ## Credits
 `plan-with-decisions` is adapted from Aakash Gupta's
