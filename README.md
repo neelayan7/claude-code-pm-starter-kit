@@ -1,8 +1,11 @@
 # Claude Code starter kit for Product Managers
 
-From the GeekyBaller video *How I Use Claude Code as a Product Manager*.
+From Neel Sikdar's YouTube video *How I Use Claude Code as a Product Manager*.
 Copy this folder, fill in the four files in `context/`, and open it in Claude Code
 (desktop app → Code tab → open folder, or `claude` in a terminal).
+
+See it working on a made-up company: [acme-crm-sandbox](https://github.com/neelayan7/acme-crm-sandbox)
+(a low-risk change that went in automatically, and a high-risk one waiting for an engineer).
 
 ## What's inside
 | Path | What it is |
@@ -22,6 +25,13 @@ Copy this folder, fill in the four files in `context/`, and open it in Claude Co
 2. **Day 2:** put one real export in `data/raw/` (cancellations, tickets, survey). Ask a real question.
 3. **Day 3:** every time you correct Claude, add a line to `context/lessons.md`.
 4. **Day 5:** the task you did twice this week becomes a recipe. Copy a skill folder and edit it.
+
+## Not a Product Manager yet? Use it as a portfolio project
+1. Fill in `context/` for an app you use every day (Zomato, Swiggy, Spotify, the product at your job).
+2. Put public data in `data/raw/`: 200 Play Store or App Store reviews, or a public dataset.
+3. Use `find-patterns` to get the top 3 complaints with exact quotes and counts.
+4. Use `plan-with-decisions` to plan one fix, and list the decisions you'd make.
+5. Push it to GitHub and link it on your resume.
 
 ## Small things that matter
 - Short `CLAUDE.md`. Delete any line that wouldn't cause a mistake if it were gone.
